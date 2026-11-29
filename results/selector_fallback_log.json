@@ -1,0 +1,17 @@
+{
+  "total_selector_fits": 4575,
+  "distinct_selector_fits": 410,
+  "distinct_by_n_top": {
+    "20": 126,
+    "50": 135,
+    "100": 149
+  },
+  "fallback_count": 0,
+  "min_features_meeting_threshold": 7,
+  "main_process_fits_logged_in_memory": 75,
+  "outer_refit_fallback": {
+    "LR": 0,
+    "RF": 0,
+    "GB": 0
+  }
+}
